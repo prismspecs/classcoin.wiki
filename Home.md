@@ -65,3 +65,12 @@ Now run the mining software:
 You should see something like this
 
 ![a view of the mining software](https://github.com/prismspecs/classcoin/raw/master/documentation/ss-miner1.png)
+
+You are successfully mining!
+
+# Checking your balance
+
+After mining for a while (give it at least 30 minutes) you can check your balance by doing the following in Terminal from within the `src` folder
+
+- `./classwallet --scan-coinbase-transactions`
+- Enter your wallet name and password, then check your balance at the prompt. Hopefully you will have some coin!
