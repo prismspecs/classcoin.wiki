@@ -24,4 +24,4 @@ At this point, after 10-30 minutes of compiling, the software will hopefully be 
 - `cd src`
 
 Take a look around. You should see something like this:
-![a view of the src folder after compiling the software](../documentation/ss-src-folder.png)
+![a view of the src folder after compiling the software](documentation/ss-src-folder.png)
